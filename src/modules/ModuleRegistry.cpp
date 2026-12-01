@@ -18,6 +18,7 @@
 #include "hud/compass.hpp"
 #include "hud/armorhud.hpp"
 #include "hud/potionhud.hpp"
+#include "hud/reach.hpp"
 #include "player/timechanger.hpp"
 #include "player/autosprint.hpp"
 #include "player/weatherchanger.hpp"
