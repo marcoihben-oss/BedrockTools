@@ -94,6 +94,7 @@ void registerAllModules() {
     auto& registry = ModuleRegistry::get();
     if (!registry.modules().empty()) return;
     registry.emplace<FullbrightModule>();
+    registry.emplace<ReachCounterSetting>();
     registry.emplace<MotionBlurModule>();
     registry.emplace<FogColorModule>();
     registry.emplace<GlintColorModule>();
